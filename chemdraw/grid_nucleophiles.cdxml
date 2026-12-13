@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CDXML CreationProgram="ChemDraw 16.0.0.82" BoundingBox="100.05 133.93 357.90 203.07" WindowPosition="-2147483648 -2147483648" WindowSize="-2147483648 -2147483648" FractionalWidths="yes" InterpretChemically="yes" ShowAtomQuery="yes" ShowAtomStereo="no" ShowAtomEnhancedStereo="yes" ShowAtomNumber="no" ShowResidueID="no" ShowBondQuery="yes" ShowBondRxn="yes" ShowBondStereo="no" ShowTerminalCarbonLabels="no" ShowNonTerminalCarbonLabels="no" HideImplicitHydrogens="no" LabelFont="3" LabelSize="10" LabelFace="96" CaptionFont="3" CaptionSize="10" HashSpacing="2.50" MarginWidth="1.60" LineWidth="0.60" BoldWidth="2" BondLength="14.40" BondSpacing="18" ChainAngle="120" LabelJustification="Auto" CaptionJustification="Left" AminoAcidTermini="HOH" ShowSequenceTermini="yes" ShowSequenceBonds="yes" ResidueWrapCount="40" ResidueBlockCount="10" ResidueZigZag="yes" NumberResidueBlocks="no" PrintMargins="36 36 36 36" ChemPropName="" ChemPropFormula="Chemical Formula: " ChemPropExactMass="Exact Mass: " ChemPropMolWt="Molecular Weight: " ChemPropMOverZ="m/z: " ChemPropAnalysis="Elemental Analysis: " ChemPropBoilingPt="Boiling Point: " ChemPropMeltingPt="Melting Point: " ChemPropCritTemp="Critical Temp: " ChemPropCritPres="Critical Pres: " ChemPropCritVol="Critical Vol: " ChemPropGibbs="Gibbs Energy: " ChemPropLogP="Log P: " ChemPropMR="MR: " ChemPropHenry="Henry's Law: " ChemPropEForm="Heat of Form: " ChemProptPSA="tPSA: " ChemPropCLogP="CLogP: " ChemPropCMR="CMR: " ChemPropLogS="LogS: " ChemPropPKa="pKa: " ChemPropID="" color="0" bgcolor="1" RxnAutonumberStart="1" RxnAutonumberConditions="no" RxnAutonumberStyle="Roman" RxnAutonumberFormat="(#)"><colortable>
+<color r="1" g="1" b="1" />
+<color r="0" g="0" b="0" />
+<color r="1" g="0" b="0" />
+<color r="1" g="1" b="0" />
+<color r="0" g="1" b="0" />
+<color r="0" g="1" b="1" />
+<color r="0" g="0" b="1" />
+<color r="1" g="0" b="1" />
+</colortable><fonttable>
+<font id="3" charset="iso-8859-1" name="Arial" />
+</fonttable>
+<page id="1063" BoundingBox="0 0 394 240" Width="394" Height="240" HeaderPosition="36" FooterPosition="36" PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="1000" BoundingBox="103.30 141.45 103.30 141.45" Z="1001">
+<n id="1002" p="103.30 141.45" Z="1003" Element="8" NumHydrogens="1" NeedsClean="yes" Charge="-1">
+<t id="1004" p="100.05 144.97" BoundingBox="100.30 133.93 106.30 141.45" LabelJustification="Auto">
+<s font="3" size="10" face="96">OH</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+</fragment>
+<fragment id="1005" BoundingBox="171.30 141.45 185.70 141.45" Z="1006">
+<n id="1007" p="171.30 141.45" Z="1008" />
+<n id="1009" p="185.70 141.45" Z="1010" Element="8" NumHydrogens="0" NeedsClean="yes" Charge="-1">
+<t id="1011" p="182.45 144.97" BoundingBox="182.70 133.93 188.70 141.45" LabelJustification="Auto">
+<s font="3" size="10" face="96">O</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+<b id="1012" Z="1013" B="1007" E="1009" />
+</fragment>
+<fragment id="1014" BoundingBox="246.70 141.45 261.10 141.45" Z="1015">
+<n id="1016" p="261.10 141.45" Z="1017" Element="6" NumHydrogens="0" NeedsClean="yes" Charge="-1">
+<t id="1018" p="257.85 144.97" BoundingBox="258.10 133.93 264.10 141.45" LabelJustification="Auto">
+<s font="3" size="10" face="96">C</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+<n id="1019" p="246.70 141.45" Z="1020" Element="7" NumHydrogens="0" NeedsClean="yes">
+<t id="1021" p="243.45 144.97" BoundingBox="243.70 133.93 249.70 141.45" LabelJustification="Auto">
+<s font="3" size="10" face="96">N</s>
+</t>
+</n>
+<b id="1022" Z="1023" B="1016" E="1019" Order="3" />
+</fragment>
+<fragment id="1024" BoundingBox="326.10 141.45 354.90 141.45" Z="1025">
+<n id="1026" p="326.10 141.45" Z="1027" Element="7" NumHydrogens="0" NeedsClean="yes" Charge="-1">
+<t id="1028" p="322.85 144.97" BoundingBox="323.10 133.93 329.10 141.45" LabelJustification="Auto">
+<s font="3" size="10" face="96">N</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+<n id="1029" p="340.50 141.45" Z="1030" Element="7" NumHydrogens="0" NeedsClean="yes" Charge="1">
+<t id="1031" p="337.25 144.97" BoundingBox="337.50 133.93 343.50 141.45" LabelJustification="Auto">
+<s font="3" size="10" face="96">N</s><s font="3" size="10" face="64">+</s>
+</t>
+</n>
+<n id="1032" p="354.90 141.45" Z="1033" Element="7" NumHydrogens="0" NeedsClean="yes" Charge="-1">
+<t id="1034" p="351.65 144.97" BoundingBox="351.90 133.93 357.90 141.45" LabelJustification="Auto">
+<s font="3" size="10" face="96">N</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+<b id="1035" Z="1036" B="1026" E="1029" Order="2" />
+<b id="1037" Z="1038" B="1029" E="1032" Order="2" />
+</fragment>
+<fragment id="1039" BoundingBox="103.30 199.55 103.30 199.55" Z="1040">
+<n id="1041" p="103.30 199.55" Z="1042" Element="16" NumHydrogens="1" NeedsClean="yes" Charge="-1">
+<t id="1043" p="100.05 203.07" BoundingBox="100.30 192.03 106.30 199.55" LabelJustification="Auto">
+<s font="3" size="10" face="96">SH</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+</fragment>
+<fragment id="1044" BoundingBox="171.30 199.55 185.70 199.55" Z="1045">
+<n id="1046" p="171.30 199.55" Z="1047" />
+<n id="1048" p="185.70 199.55" Z="1049" Element="16" NumHydrogens="0" NeedsClean="yes" Charge="-1">
+<t id="1050" p="182.45 203.07" BoundingBox="182.70 192.03 188.70 199.55" LabelJustification="Auto">
+<s font="3" size="10" face="96">S</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+<b id="1051" Z="1052" B="1046" E="1048" />
+</fragment>
+<fragment id="1053" BoundingBox="246.70 199.55 246.70 199.55" Z="1054">
+<n id="1055" p="246.70 199.55" Z="1056" Element="7" NumHydrogens="3" NeedsClean="yes">
+<t id="1057" p="243.45 203.07" BoundingBox="243.70 192.03 249.70 199.55" LabelJustification="Auto">
+<s font="3" size="10" face="96">NH3</s>
+</t>
+</n>
+</fragment>
+<fragment id="1058" BoundingBox="325.70 199.55 325.70 199.55" Z="1059">
+<n id="1060" p="325.70 199.55" Z="1061" Element="8" NumHydrogens="2" NeedsClean="yes">
+<t id="1062" p="322.45 203.07" BoundingBox="322.70 192.03 328.70 199.55" LabelJustification="Auto">
+<s font="3" size="10" face="96">OH2</s>
+</t>
+</n>
+</fragment>
+<t id="1064" p="103.30 154.95" BoundingBox="82.15 145.85 124.45 156.95" Z="1065" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">hydroxide</s>
+</t><t id="1066" p="178.50 154.95" BoundingBox="157.35 145.85 199.65 156.95" Z="1067" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">methoxide</s>
+</t><t id="1068" p="253.90 154.95" BoundingBox="237.45 145.85 270.35 156.95" Z="1069" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">cyanide</s>
+</t><t id="1070" p="340.50 154.95" BoundingBox="328.75 145.85 352.25 156.95" Z="1071" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">azide</s>
+</t><t id="1072" p="103.30 213.05" BoundingBox="75.10 203.95 131.50 215.05" Z="1073" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">hydrosulfide</s>
+</t><t id="1074" p="178.50 213.05" BoundingBox="143.25 203.95 213.75 215.05" Z="1075" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">methanethiolate</s>
+</t><t id="1076" p="246.70 213.05" BoundingBox="230.25 203.95 263.15 215.05" Z="1077" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">ammonia</s>
+</t><t id="1078" p="325.70 213.05" BoundingBox="313.95 203.95 337.45 215.05" Z="1079" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">water</s>
+</t><t id="1080" p="75.10 119.93" BoundingBox="75.10 110.83 164.40 121.93" Z="1081" CaptionJustification="Left" Justification="Left" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">Common nucleophiles</s>
+</t></page>
+</CDXML>

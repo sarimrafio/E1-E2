@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CDXML CreationProgram="ChemDraw 16.0.0.82" BoundingBox="103.30 273.40 271.72 317.92" WindowPosition="-2147483648 -2147483648" WindowSize="-2147483648 -2147483648" FractionalWidths="yes" InterpretChemically="yes" ShowAtomQuery="yes" ShowAtomStereo="no" ShowAtomEnhancedStereo="yes" ShowAtomNumber="no" ShowResidueID="no" ShowBondQuery="yes" ShowBondRxn="yes" ShowBondStereo="no" ShowTerminalCarbonLabels="no" ShowNonTerminalCarbonLabels="no" HideImplicitHydrogens="no" LabelFont="3" LabelSize="10" LabelFace="96" CaptionFont="3" CaptionSize="10" HashSpacing="2.50" MarginWidth="1.60" LineWidth="0.60" BoldWidth="2" BondLength="14.40" BondSpacing="18" ChainAngle="120" LabelJustification="Auto" CaptionJustification="Left" AminoAcidTermini="HOH" ShowSequenceTermini="yes" ShowSequenceBonds="yes" ResidueWrapCount="40" ResidueBlockCount="10" ResidueZigZag="yes" NumberResidueBlocks="no" PrintMargins="36 36 36 36" ChemPropName="" ChemPropFormula="Chemical Formula: " ChemPropExactMass="Exact Mass: " ChemPropMolWt="Molecular Weight: " ChemPropMOverZ="m/z: " ChemPropAnalysis="Elemental Analysis: " ChemPropBoilingPt="Boiling Point: " ChemPropMeltingPt="Melting Point: " ChemPropCritTemp="Critical Temp: " ChemPropCritPres="Critical Pres: " ChemPropCritVol="Critical Vol: " ChemPropGibbs="Gibbs Energy: " ChemPropLogP="Log P: " ChemPropMR="MR: " ChemPropHenry="Henry's Law: " ChemPropEForm="Heat of Form: " ChemProptPSA="tPSA: " ChemPropCLogP="CLogP: " ChemPropCMR="CMR: " ChemPropLogS="LogS: " ChemPropPKa="pKa: " ChemPropID="" color="0" bgcolor="1" RxnAutonumberStart="1" RxnAutonumberConditions="no" RxnAutonumberStyle="Roman" RxnAutonumberFormat="(#)"><colortable>
+<color r="1" g="1" b="1" />
+<color r="0" g="0" b="0" />
+<color r="1" g="0" b="0" />
+<color r="1" g="1" b="0" />
+<color r="0" g="1" b="0" />
+<color r="0" g="1" b="1" />
+<color r="0" g="0" b="1" />
+<color r="1" g="0" b="1" />
+</colortable><fonttable>
+<font id="3" charset="iso-8859-1" name="Arial" />
+</fonttable>
+<page id="1063" BoundingBox="0 0 308 354" Width="308" Height="354" HeaderPosition="36" FooterPosition="36" PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="1000" BoundingBox="103.30 285.60 128.24 314.40" Z="1001">
+<n id="1002" p="128.24 307.20" Z="1003" />
+<n id="1004" p="128.24 292.80" Z="1005" />
+<n id="1006" p="115.77 285.60" Z="1007" />
+<n id="1008" p="103.30 292.80" Z="1009" />
+<n id="1010" p="103.30 307.20" Z="1011" />
+<n id="1012" p="115.77 314.40" Z="1013" />
+<b id="1014" Z="1015" B="1002" E="1004" />
+<b id="1016" Z="1017" B="1004" E="1006" Order="2" DoublePosition="Right" />
+<b id="1018" Z="1019" B="1006" E="1008" />
+<b id="1020" Z="1021" B="1008" E="1010" Order="2" DoublePosition="Right" />
+<b id="1022" Z="1023" B="1010" E="1012" />
+<b id="1024" Z="1025" B="1012" E="1002" Order="2" DoublePosition="Right" />
+</fragment>
+<arrow id="1026" BoundingBox="153.86 296.00 208.61 304.00" Z="1027" FillType="None" ArrowheadHead="Full" ArrowheadType="Solid" HeadSize="1000" ArrowheadCenterSize="875" ArrowheadWidth="250" Head3D="208.61 300.00 0" Tail3D="153.86 300.00 0" LineWidth="0.60" />
+<t InterpretChemically="no" id="1028" p="181.24 282.50" BoundingBox="169.49 273.40 192.99 296.00" Z="1029" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">Br</s><s font="3" size="10.0" color="0" face="32">2
+</s><s font="3" size="10.0" color="0" face="96">FeBr</s><s font="3" size="10.0" color="0" face="32">3</s>
+</t>
+<fragment id="1030" BoundingBox="226.31 285.60 263.72 314.40" Z="1031">
+<n id="1032" p="263.72 314.40" Z="1033" Element="35" NumHydrogens="0" NeedsClean="yes">
+<t id="1034" p="260.47 317.92" BoundingBox="260.72 306.88 271.72 314.40" LabelJustification="Auto">
+<s font="3" size="10" face="96">Br</s>
+</t>
+</n>
+<n id="1035" p="251.25 307.20" Z="1036" />
+<n id="1037" p="251.25 292.80" Z="1038" />
+<n id="1039" p="238.78 285.60" Z="1040" />
+<n id="1041" p="226.31 292.80" Z="1042" />
+<n id="1043" p="226.31 307.20" Z="1044" />
+<n id="1045" p="238.78 314.40" Z="1046" />
+<b id="1047" Z="1048" B="1032" E="1035" />
+<b id="1049" Z="1050" B="1035" E="1037" Order="2" DoublePosition="Right" />
+<b id="1051" Z="1052" B="1037" E="1039" />
+<b id="1053" Z="1054" B="1039" E="1041" Order="2" DoublePosition="Right" />
+<b id="1055" Z="1056" B="1041" E="1043" />
+<b id="1057" Z="1058" B="1043" E="1045" Order="2" DoublePosition="Right" />
+<b id="1059" Z="1060" B="1045" E="1035" />
+</fragment>
+<scheme id="1061">
+<step id="1062" ReactionStepReactants="1000" ReactionStepProducts="1030" ReactionStepArrows="1026" ReactionStepObjectsAboveArrow="1028" />
+</scheme>
+<t InterpretChemically="no" id="1064" p="103.30 259.40" BoundingBox="103.30 250.30 206.70 261.40" Z="1065" CaptionJustification="Left" Justification="Left" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">Bromination of benzene</s>
+</t></page>
+</CDXML>

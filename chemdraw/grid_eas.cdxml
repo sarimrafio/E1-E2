@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CDXML CreationProgram="ChemDraw 16.0.0.82" BoundingBox="103.30 141.45 435.81 322.57" WindowPosition="-2147483648 -2147483648" WindowSize="-2147483648 -2147483648" FractionalWidths="yes" InterpretChemically="yes" ShowAtomQuery="yes" ShowAtomStereo="no" ShowAtomEnhancedStereo="yes" ShowAtomNumber="no" ShowResidueID="no" ShowBondQuery="yes" ShowBondRxn="yes" ShowBondStereo="no" ShowTerminalCarbonLabels="no" ShowNonTerminalCarbonLabels="no" HideImplicitHydrogens="no" LabelFont="3" LabelSize="10" LabelFace="96" CaptionFont="3" CaptionSize="10" HashSpacing="2.50" MarginWidth="1.60" LineWidth="0.60" BoldWidth="2" BondLength="14.40" BondSpacing="18" ChainAngle="120" LabelJustification="Auto" CaptionJustification="Left" AminoAcidTermini="HOH" ShowSequenceTermini="yes" ShowSequenceBonds="yes" ResidueWrapCount="40" ResidueBlockCount="10" ResidueZigZag="yes" NumberResidueBlocks="no" PrintMargins="36 36 36 36" ChemPropName="" ChemPropFormula="Chemical Formula: " ChemPropExactMass="Exact Mass: " ChemPropMolWt="Molecular Weight: " ChemPropMOverZ="m/z: " ChemPropAnalysis="Elemental Analysis: " ChemPropBoilingPt="Boiling Point: " ChemPropMeltingPt="Melting Point: " ChemPropCritTemp="Critical Temp: " ChemPropCritPres="Critical Pres: " ChemPropCritVol="Critical Vol: " ChemPropGibbs="Gibbs Energy: " ChemPropLogP="Log P: " ChemPropMR="MR: " ChemPropHenry="Henry's Law: " ChemPropEForm="Heat of Form: " ChemProptPSA="tPSA: " ChemPropCLogP="CLogP: " ChemPropCMR="CMR: " ChemPropLogS="LogS: " ChemPropPKa="pKa: " ChemPropID="" color="0" bgcolor="1" RxnAutonumberStart="1" RxnAutonumberConditions="no" RxnAutonumberStyle="Roman" RxnAutonumberFormat="(#)"><colortable>
+<color r="1" g="1" b="1" />
+<color r="0" g="0" b="0" />
+<color r="1" g="0" b="0" />
+<color r="1" g="1" b="0" />
+<color r="0" g="1" b="0" />
+<color r="0" g="1" b="1" />
+<color r="0" g="0" b="1" />
+<color r="1" g="0" b="1" />
+</colortable><fonttable>
+<font id="3" charset="iso-8859-1" name="Arial" />
+</fonttable>
+<page id="1384" BoundingBox="0 0 472 359" Width="472" Height="359" HeaderPosition="36" FooterPosition="36" PrintTrimMarks="yes" HeightPages="1" WidthPages="1">
+<fragment id="1000" BoundingBox="103.30 141.45 155.21 168.95" Z="1001">
+<n id="1002" p="103.30 150.95" Z="1003" />
+<n id="1004" p="113.07 161.53" Z="1005" Element="8" NumHydrogens="0" NeedsClean="yes">
+<t id="1006" p="109.82 165.05" BoundingBox="110.07 154.01 116.07 161.53" LabelJustification="Auto">
+<s font="3" size="10" face="96">O</s>
+</t>
+</n>
+<n id="1007" p="127.11 158.37" Z="1008" />
+<n id="1009" p="136.88 168.95" Z="1010" />
+<n id="1011" p="150.93 165.78" Z="1012" />
+<n id="1013" p="155.21 152.03" Z="1014" />
+<n id="1015" p="145.44 141.45" Z="1016" />
+<n id="1017" p="131.40 144.62" Z="1018" />
+<b id="1019" Z="1020" B="1002" E="1004" />
+<b id="1021" Z="1022" B="1004" E="1007" />
+<b id="1023" Z="1024" B="1007" E="1009" Order="2" DoublePosition="Right" />
+<b id="1025" Z="1026" B="1009" E="1011" />
+<b id="1027" Z="1028" B="1011" E="1013" Order="2" DoublePosition="Right" />
+<b id="1029" Z="1030" B="1013" E="1015" />
+<b id="1031" Z="1032" B="1015" E="1017" Order="2" DoublePosition="Right" />
+<b id="1033" Z="1034" B="1017" E="1007" />
+</fragment>
+<fragment id="1035" BoundingBox="197.81 142.73 241.01 167.67" Z="1036">
+<n id="1037" p="241.01 155.20" Z="1038" Element="8" NumHydrogens="1" NeedsClean="yes">
+<t id="1039" p="237.76 158.72" BoundingBox="238.01 147.68 244.01 155.20" LabelJustification="Auto">
+<s font="3" size="10" face="96">OH</s>
+</t>
+</n>
+<n id="1040" p="226.61 155.20" Z="1041" />
+<n id="1042" p="219.41 142.73" Z="1043" />
+<n id="1044" p="205.01 142.73" Z="1045" />
+<n id="1046" p="197.81 155.20" Z="1047" />
+<n id="1048" p="205.01 167.67" Z="1049" />
+<n id="1050" p="219.41 167.67" Z="1051" />
+<b id="1052" Z="1053" B="1037" E="1040" />
+<b id="1054" Z="1055" B="1040" E="1042" Order="2" DoublePosition="Right" />
+<b id="1056" Z="1057" B="1042" E="1044" />
+<b id="1058" Z="1059" B="1044" E="1046" Order="2" DoublePosition="Right" />
+<b id="1060" Z="1061" B="1046" E="1048" />
+<b id="1062" Z="1063" B="1048" E="1050" Order="2" DoublePosition="Right" />
+<b id="1064" Z="1065" B="1050" E="1040" />
+</fragment>
+<fragment id="1066" BoundingBox="290.61 142.73 333.81 167.67" Z="1067">
+<n id="1068" p="333.81 155.20" Z="1069" Element="7" NumHydrogens="2" NeedsClean="yes">
+<t id="1070" p="330.56 158.72" BoundingBox="330.81 147.68 336.81 155.20" LabelJustification="Auto">
+<s font="3" size="10" face="96">NH2</s>
+</t>
+</n>
+<n id="1071" p="319.41 155.20" Z="1072" />
+<n id="1073" p="312.21 142.73" Z="1074" />
+<n id="1075" p="297.81 142.73" Z="1076" />
+<n id="1077" p="290.61 155.20" Z="1078" />
+<n id="1079" p="297.81 167.67" Z="1080" />
+<n id="1081" p="312.21 167.67" Z="1082" />
+<b id="1083" Z="1084" B="1068" E="1071" />
+<b id="1085" Z="1086" B="1071" E="1073" Order="2" DoublePosition="Right" />
+<b id="1087" Z="1088" B="1073" E="1075" />
+<b id="1089" Z="1090" B="1075" E="1077" Order="2" DoublePosition="Right" />
+<b id="1091" Z="1092" B="1077" E="1079" />
+<b id="1093" Z="1094" B="1079" E="1081" Order="2" DoublePosition="Right" />
+<b id="1095" Z="1096" B="1081" E="1071" />
+</fragment>
+<fragment id="1097" BoundingBox="387.41 142.73 430.61 167.67" Z="1098">
+<n id="1099" p="430.61 155.20" Z="1100" />
+<n id="1101" p="416.21 155.20" Z="1102" />
+<n id="1103" p="409.01 142.73" Z="1104" />
+<n id="1105" p="394.61 142.73" Z="1106" />
+<n id="1107" p="387.41 155.20" Z="1108" />
+<n id="1109" p="394.61 167.67" Z="1110" />
+<n id="1111" p="409.01 167.67" Z="1112" />
+<b id="1113" Z="1114" B="1099" E="1101" />
+<b id="1115" Z="1116" B="1101" E="1103" Order="2" DoublePosition="Right" />
+<b id="1117" Z="1118" B="1103" E="1105" />
+<b id="1119" Z="1120" B="1105" E="1107" Order="2" DoublePosition="Right" />
+<b id="1121" Z="1122" B="1107" E="1109" />
+<b id="1123" Z="1124" B="1109" E="1111" Order="2" DoublePosition="Right" />
+<b id="1125" Z="1126" B="1111" E="1101" />
+</fragment>
+<fragment id="1127" BoundingBox="103.30 217.13 146.50 242.07" Z="1128">
+<n id="1129" p="146.50 229.60" Z="1130" Element="17" NumHydrogens="0" NeedsClean="yes">
+<t id="1131" p="143.25 233.12" BoundingBox="143.50 222.08 154.50 229.60" LabelJustification="Auto">
+<s font="3" size="10" face="96">Cl</s>
+</t>
+</n>
+<n id="1132" p="132.10 229.60" Z="1133" />
+<n id="1134" p="124.90 217.13" Z="1135" />
+<n id="1136" p="110.50 217.13" Z="1137" />
+<n id="1138" p="103.30 229.60" Z="1139" />
+<n id="1140" p="110.50 242.07" Z="1141" />
+<n id="1142" p="124.90 242.07" Z="1143" />
+<b id="1144" Z="1145" B="1129" E="1132" />
+<b id="1146" Z="1147" B="1132" E="1134" Order="2" DoublePosition="Right" />
+<b id="1148" Z="1149" B="1134" E="1136" />
+<b id="1150" Z="1151" B="1136" E="1138" Order="2" DoublePosition="Right" />
+<b id="1152" Z="1153" B="1138" E="1140" />
+<b id="1154" Z="1155" B="1140" E="1142" Order="2" DoublePosition="Right" />
+<b id="1156" Z="1157" B="1142" E="1132" />
+</fragment>
+<fragment id="1158" BoundingBox="195.10 217.13 238.30 242.07" Z="1159">
+<n id="1160" p="238.30 229.60" Z="1161" Element="35" NumHydrogens="0" NeedsClean="yes">
+<t id="1162" p="235.05 233.12" BoundingBox="235.30 222.08 246.30 229.60" LabelJustification="Auto">
+<s font="3" size="10" face="96">Br</s>
+</t>
+</n>
+<n id="1163" p="223.90 229.60" Z="1164" />
+<n id="1165" p="216.70 217.13" Z="1166" />
+<n id="1167" p="202.30 217.13" Z="1168" />
+<n id="1169" p="195.10 229.60" Z="1170" />
+<n id="1171" p="202.30 242.07" Z="1172" />
+<n id="1173" p="216.70 242.07" Z="1174" />
+<b id="1175" Z="1176" B="1160" E="1163" />
+<b id="1177" Z="1178" B="1163" E="1165" Order="2" DoublePosition="Right" />
+<b id="1179" Z="1180" B="1165" E="1167" />
+<b id="1181" Z="1182" B="1167" E="1169" Order="2" DoublePosition="Right" />
+<b id="1183" Z="1184" B="1169" E="1171" />
+<b id="1185" Z="1186" B="1171" E="1173" Order="2" DoublePosition="Right" />
+<b id="1187" Z="1188" B="1173" E="1163" />
+</fragment>
+<fragment id="1189" BoundingBox="286.90 217.13 337.30 242.07" Z="1190">
+<n id="1191" p="337.30 217.13" Z="1192" Element="8" NumHydrogens="0" NeedsClean="yes">
+<t id="1193" p="334.05 220.65" BoundingBox="334.30 209.61 340.30 217.13" LabelJustification="Auto">
+<s font="3" size="10" face="96">O</s>
+</t>
+</n>
+<n id="1194" p="330.10 229.60" Z="1195" Element="7" NumHydrogens="0" NeedsClean="yes" Charge="1">
+<t id="1196" p="326.85 233.12" BoundingBox="327.10 222.08 333.10 229.60" LabelJustification="Auto">
+<s font="3" size="10" face="96">N</s><s font="3" size="10" face="64">+</s>
+</t>
+</n>
+<n id="1197" p="337.30 242.07" Z="1198" Element="8" NumHydrogens="0" NeedsClean="yes" Charge="-1">
+<t id="1199" p="334.05 245.59" BoundingBox="334.30 234.55 340.30 242.07" LabelJustification="Auto">
+<s font="3" size="10" face="96">O</s><s font="3" size="10" face="64">-</s>
+</t>
+</n>
+<n id="1200" p="315.70 229.60" Z="1201" />
+<n id="1202" p="308.50 217.13" Z="1203" />
+<n id="1204" p="294.10 217.13" Z="1205" />
+<n id="1206" p="286.90 229.60" Z="1207" />
+<n id="1208" p="294.10 242.07" Z="1209" />
+<n id="1210" p="308.50 242.07" Z="1211" />
+<b id="1212" Z="1213" B="1191" E="1194" Order="2" />
+<b id="1214" Z="1215" B="1194" E="1197" />
+<b id="1216" Z="1217" B="1194" E="1200" />
+<b id="1218" Z="1219" B="1200" E="1202" Order="2" DoublePosition="Right" />
+<b id="1220" Z="1221" B="1202" E="1204" />
+<b id="1222" Z="1223" B="1204" E="1206" Order="2" DoublePosition="Right" />
+<b id="1224" Z="1225" B="1206" E="1208" />
+<b id="1226" Z="1227" B="1208" E="1210" Order="2" DoublePosition="Right" />
+<b id="1228" Z="1229" B="1210" E="1200" />
+</fragment>
+<fragment id="1230" BoundingBox="383.90 215.85 435.81 243.35" Z="1231">
+<n id="1232" p="383.90 225.35" Z="1233" Element="8" NumHydrogens="0" NeedsClean="yes">
+<t id="1234" p="380.65 228.87" BoundingBox="380.90 217.83 386.90 225.35" LabelJustification="Auto">
+<s font="3" size="10" face="96">O</s>
+</t>
+</n>
+<n id="1235" p="393.67 235.93" Z="1236" />
+<n id="1237" p="407.71 232.77" Z="1238" />
+<n id="1239" p="417.48 243.35" Z="1240" />
+<n id="1241" p="431.53 240.18" Z="1242" />
+<n id="1243" p="435.81 226.43" Z="1244" />
+<n id="1245" p="426.04 215.85" Z="1246" />
+<n id="1247" p="412.00 219.02" Z="1248" />
+<b id="1249" Z="1250" B="1232" E="1235" Order="2" />
+<b id="1251" Z="1252" B="1235" E="1237" />
+<b id="1253" Z="1254" B="1237" E="1239" Order="2" DoublePosition="Right" />
+<b id="1255" Z="1256" B="1239" E="1241" />
+<b id="1257" Z="1258" B="1241" E="1243" Order="2" DoublePosition="Right" />
+<b id="1259" Z="1260" B="1243" E="1245" />
+<b id="1261" Z="1262" B="1245" E="1247" Order="2" DoublePosition="Right" />
+<b id="1263" Z="1264" B="1247" E="1237" />
+</fragment>
+<fragment id="1265" BoundingBox="103.30 292.18 160.90 317.12" Z="1266">
+<n id="1267" p="160.90 304.65" Z="1268" Element="7" NumHydrogens="0" NeedsClean="yes">
+<t id="1269" p="157.65 308.17" BoundingBox="157.90 297.13 163.90 304.65" LabelJustification="Auto">
+<s font="3" size="10" face="96">N</s>
+</t>
+</n>
+<n id="1270" p="146.50 304.65" Z="1271" />
+<n id="1272" p="132.10 304.65" Z="1273" />
+<n id="1274" p="124.90 292.18" Z="1275" />
+<n id="1276" p="110.50 292.18" Z="1277" />
+<n id="1278" p="103.30 304.65" Z="1279" />
+<n id="1280" p="110.50 317.12" Z="1281" />
+<n id="1282" p="124.90 317.12" Z="1283" />
+<b id="1284" Z="1285" B="1267" E="1270" Order="3" />
+<b id="1286" Z="1287" B="1270" E="1272" />
+<b id="1288" Z="1289" B="1272" E="1274" Order="2" DoublePosition="Right" />
+<b id="1290" Z="1291" B="1274" E="1276" />
+<b id="1292" Z="1293" B="1276" E="1278" Order="2" DoublePosition="Right" />
+<b id="1294" Z="1295" B="1278" E="1280" />
+<b id="1296" Z="1297" B="1280" E="1282" Order="2" DoublePosition="Right" />
+<b id="1298" Z="1299" B="1282" E="1272" />
+</fragment>
+<fragment id="1300" BoundingBox="203.50 292.18 253.90 317.12" Z="1301">
+<n id="1302" p="253.90 317.12" Z="1303" />
+<n id="1304" p="246.70 304.65" Z="1305" />
+<n id="1306" p="253.90 292.18" Z="1307" Element="8" NumHydrogens="0" NeedsClean="yes">
+<t id="1308" p="250.65 295.69" BoundingBox="250.90 284.66 256.90 292.18" LabelJustification="Auto">
+<s font="3" size="10" face="96">O</s>
+</t>
+</n>
+<n id="1309" p="232.30 304.65" Z="1310" />
+<n id="1311" p="225.10 292.18" Z="1312" />
+<n id="1313" p="210.70 292.18" Z="1314" />
+<n id="1315" p="203.50 304.65" Z="1316" />
+<n id="1317" p="210.70 317.12" Z="1318" />
+<n id="1319" p="225.10 317.12" Z="1320" />
+<b id="1321" Z="1322" B="1302" E="1304" />
+<b id="1323" Z="1324" B="1304" E="1306" Order="2" />
+<b id="1325" Z="1326" B="1304" E="1309" />
+<b id="1327" Z="1328" B="1309" E="1311" Order="2" DoublePosition="Right" />
+<b id="1329" Z="1330" B="1311" E="1313" />
+<b id="1331" Z="1332" B="1313" E="1315" Order="2" DoublePosition="Right" />
+<b id="1333" Z="1334" B="1315" E="1317" />
+<b id="1335" Z="1336" B="1317" E="1319" Order="2" DoublePosition="Right" />
+<b id="1337" Z="1338" B="1319" E="1309" />
+</fragment>
+<fragment id="1339" BoundingBox="296.50 290.25 354.10 319.05" Z="1340">
+<n id="1341" p="354.10 304.65" Z="1342" Element="9" NumHydrogens="0" NeedsClean="yes">
+<t id="1343" p="350.85 308.17" BoundingBox="351.10 297.13 357.10 304.65" LabelJustification="Auto">
+<s font="3" size="10" face="96">F</s>
+</t>
+</n>
+<n id="1344" p="339.70 304.65" Z="1345" />
+<n id="1346" p="339.70 319.05" Z="1347" Element="9" NumHydrogens="0" NeedsClean="yes">
+<t id="1348" p="336.45 322.57" BoundingBox="336.70 311.53 342.70 319.05" LabelJustification="Auto">
+<s font="3" size="10" face="96">F</s>
+</t>
+</n>
+<n id="1349" p="339.70 290.25" Z="1350" Element="9" NumHydrogens="0" NeedsClean="yes">
+<t id="1351" p="336.45 293.77" BoundingBox="336.70 282.73 342.70 290.25" LabelJustification="Auto">
+<s font="3" size="10" face="96">F</s>
+</t>
+</n>
+<n id="1352" p="325.30 304.65" Z="1353" />
+<n id="1354" p="318.10 292.18" Z="1355" />
+<n id="1356" p="303.70 292.18" Z="1357" />
+<n id="1358" p="296.50 304.65" Z="1359" />
+<n id="1360" p="303.70 317.12" Z="1361" />
+<n id="1362" p="318.10 317.12" Z="1363" />
+<b id="1364" Z="1365" B="1341" E="1344" />
+<b id="1366" Z="1367" B="1344" E="1346" />
+<b id="1368" Z="1369" B="1344" E="1349" />
+<b id="1370" Z="1371" B="1344" E="1352" />
+<b id="1372" Z="1373" B="1352" E="1354" Order="2" DoublePosition="Right" />
+<b id="1374" Z="1375" B="1354" E="1356" />
+<b id="1376" Z="1377" B="1356" E="1358" Order="2" DoublePosition="Right" />
+<b id="1378" Z="1379" B="1358" E="1360" />
+<b id="1380" Z="1381" B="1360" E="1362" Order="2" DoublePosition="Right" />
+<b id="1382" Z="1383" B="1362" E="1352" />
+</fragment>
+<t id="1385" p="129.25 182.45" BoundingBox="112.80 173.35 145.70 184.45" Z="1386" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">anisole</s>
+</t><t id="1387" p="219.41 181.17" BoundingBox="205.31 172.07 233.51 183.17" Z="1388" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">phenol</s>
+</t><t id="1389" p="312.21 181.17" BoundingBox="295.76 172.07 328.66 183.17" Z="1390" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">aniline</s>
+</t><t id="1391" p="409.01 181.17" BoundingBox="392.56 172.07 425.46 183.17" Z="1392" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">toluene</s>
+</t><t id="1393" p="124.90 255.57" BoundingBox="94.35 246.47 155.45 257.57" Z="1394" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">chlorobenzene</s>
+</t><t id="1395" p="216.70 255.57" BoundingBox="188.50 246.47 244.90 257.57" Z="1396" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">bromobenzene</s>
+</t><t id="1397" p="312.10 255.57" BoundingBox="283.90 246.47 340.30 257.57" Z="1398" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">nitrobenzene</s>
+</t><t id="1399" p="409.86 256.85" BoundingBox="381.66 247.75 438.06 258.85" Z="1400" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">benzaldehyde</s>
+</t><t id="1401" p="132.10 330.62" BoundingBox="103.90 321.52 160.30 332.62" Z="1402" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">benzonitrile</s>
+</t><t id="1403" p="228.70 330.62" BoundingBox="200.50 321.52 256.90 332.62" Z="1404" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">acetophenone</s>
+</t><t id="1405" p="325.30 332.55" BoundingBox="268.90 323.45 381.70 334.55" Z="1406" CaptionJustification="Center" Justification="Center" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">(trifluoromethyl)benzene</s>
+</t><t id="1407" p="94.35 127.45" BoundingBox="94.35 118.35 291.75 129.45" Z="1408" CaptionJustification="Left" Justification="Left" LineHeight="auto">
+<s font="3" size="10.0" color="0" face="96">Substituted benzenes for directing effects</s>
+</t></page>
+</CDXML>
