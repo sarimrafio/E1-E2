@@ -3,7 +3,7 @@
 <head>
 <link rel="icon" href="data:,">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Organic chemistry study notes: SN1, SN2, E1, E2, aromatic substitution, name reactions, alkenes</title>
 <meta name="claude:search" content="Illustrated organic chemistry study notes built from eight lecture PDFs: nucleophilic substitution (SN1, SN2), elimination (E1, E2), electrophilic aromatic substitution and Friedel-Crafts, deciding between SN1, SN2, E1 and E2, name reactions (Fischer esterification, reductive amination, aldol, Wittig, pinacol) and alkene reactions (oxymercuration, hydroboration, halohydrins, epoxides, hydroxylation, ozonolysis). Redrawn diagrams, plain-language explanations and worked practice answers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,15 +32,6 @@ body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--body
 a{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
 </style>
-</head>
-<body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<marker id="ahf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" class="mfill-flow"/></marker>
-<marker id="ahk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mfill-ink"/></marker>
-<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mfill-hyd"/></marker>
-<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mfill-pi"/></marker>
-</defs></svg>
 <style>
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
 header.top{padding:44px 0 26px}
@@ -128,7 +119,6 @@ svg .ok1{stroke:var(--accent);stroke-width:3} svg .ok2{stroke:var(--hyd);stroke-
 .partbar p:last-child{margin:0;color:var(--quiet)}
 nav.chips .grp{flex:none;align-self:center;font:700 11.5px/1 var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--accent);padding:0 4px 0 8px}
 </style>
-
 <style>
 .partbar .toc{display:flex;flex-wrap:wrap;gap:6px 8px;margin:14px 0 0}
 .partbar .toc a{font:500 12.5px/1.25 var(--body);text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 11px}
@@ -147,7 +137,6 @@ table.dg td.c{text-align:center;vertical-align:middle}
 table.dg td small,table.dg th small{display:block;color:var(--quiet);font-size:.8em;font-weight:500;margin-top:3px}
 table.dg tr:first-child th{white-space:nowrap}
 </style>
-
 <style>
 figure.mech{padding:0;overflow:hidden}
 .mech .mtop{padding:14px 16px 6px}
@@ -225,6 +214,126 @@ figure.m3d{padding:12px 14px}
 .cfiles button{font:inherit;font-size:.9rem;padding:8px 16px;min-height:40px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;margin-right:10px}
 .cfiles code{font-size:.84rem}
 </style>
+<style id="resp">
+/* ===== Responsive layer: phone, iPad and tablet, laptop, large desktop =====
+   Fluid root size, comfortable column, safe areas, 44 px tap targets, a side index on wide screens,
+   figures that scroll sideways instead of shrinking to unreadable text. */
+:root{--gut:clamp(16px,4.4vw,40px);--navw:228px;--hit:44px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:clamp(16px,calc(11.7px + .33vw),18px);-webkit-tap-highlight-color:rgba(11,110,138,.16)}
+body{font-size:1rem;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+.wrap{max-width:56rem;padding-left:max(var(--gut),env(safe-area-inset-left));padding-right:max(var(--gut),env(safe-area-inset-right))}
+a,button,summary,[role="button"],label,input{touch-action:manipulation}
+img,svg,video{max-width:100%}
+footer{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+.ex,.tag{font-size:12px}
+.rxrow .nm,.sg .nm,.nm{font-size:.8rem}
+
+/* top bar of topic chips (phones, iPad portrait, small windows) */
+nav.chips .wrap{padding-top:8px;padding-bottom:8px;gap:8px;max-width:none;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-padding-inline:var(--gut)}
+nav.chips .wrap::-webkit-scrollbar{display:none}
+nav.chips a{display:inline-flex;align-items:center;min-height:var(--hit);padding:0 15px;font-size:14px;white-space:nowrap}
+nav.chips a[aria-current="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600}
+nav.chips a.qb[aria-current="true"]{color:var(--paper)}
+html{scroll-padding-top:calc(var(--hit) + 28px)}
+.partbar,section{scroll-margin-top:0}
+.partbar .toc{gap:8px}
+.partbar .toc a{display:inline-flex;align-items:center;min-height:var(--hit);padding:0 14px;font-size:13.5px}
+a.dl{display:inline-flex;align-items:center;min-height:var(--hit);padding:0 8px;font-size:.88rem}
+.tools input{font-size:max(16px,1rem)}
+details>summary{min-height:var(--hit)}
+details.q>summary{min-height:52px}
+.mech .mctl button,.m3d .mbar button,.cfiles button{min-height:var(--hit)}
+.mech .mdots button{min-width:var(--hit)}
+.mech .m3d summary{display:flex;align-items:center;min-height:var(--hit)}
+.m3d .mview{touch-action:pan-y;height:clamp(260px,42vh,400px)}
+
+/* figures wider than the screen: scroll sideways, keep the text readable, hint once */
+figure.fig{-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+figure.fig.pan::before{content:"\2194  Scroll sideways to see the whole figure";display:block;font:600 12.5px/1.3 var(--body);color:var(--quiet);margin:0 0 8px}
+.totop{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:30;width:var(--hit);height:var(--hit);border-radius:50%;border:1px solid var(--accent);background:var(--card);color:var(--accent);font:700 20px/1 var(--body);box-shadow:0 2px 10px rgba(0,0,0,.22);cursor:pointer;display:none;align-items:center;justify-content:center;padding:0}
+.totop.on{display:flex}
+
+
+/* 3D models on touch screens: a drag over the model would otherwise swallow the page scroll, so the model wakes on a tap */
+@media (pointer:coarse){
+  .m3d .mview:not(.live) canvas{pointer-events:none}
+  .m3d .mview::after{content:"Tap the model, then drag to rotate";position:absolute;left:10px;right:10px;bottom:10px;z-index:3;pointer-events:none;text-align:center;font:600 12.5px/1.3 var(--body);color:#33415c;background:rgba(255,255,255,.94);border:1px solid #cfd8e3;border-radius:999px;padding:6px 12px}
+  .m3d .mview.live{outline:3px solid var(--accent);outline-offset:-3px}
+  .m3d .mview.live::after{content:"Drag to rotate. Tap outside to scroll again"}
+}
+
+/* phones */
+@media (max-width:600px){
+  header.top{padding-top:26px;padding-bottom:16px}
+  .lede{font-size:1rem}
+  figure.fig{padding-left:10px;padding-right:10px}
+  details.q>summary{padding:13px 14px}
+  .ans{padding-left:14px;padding-right:14px}
+  .partbar{padding:16px 16px}
+}
+/* phones held sideways: short screens, so the bar scrolls away instead of eating a third of the view */
+@media (max-height:520px) and (max-width:1119px){
+  nav.chips{position:static}
+  header.top{padding-top:16px;padding-bottom:10px}
+  html{scroll-padding-top:12px}
+  .m3d .mview{height:min(300px,70vh)}
+}
+/* tablets in portrait: a little more air, bigger reading size */
+@media (min-width:700px) and (max-width:1119px){
+  body{font-size:1.03rem}
+  .partbar{padding:22px 26px}
+}
+
+/* iPad landscape, laptops, desktops: a side index replaces the top bar */
+@media (min-width:1120px){
+  body{padding-left:var(--navw)}
+  nav.chips{position:fixed;top:0;left:0;bottom:0;width:var(--navw);height:100vh;height:100dvh;overflow-y:auto;border-bottom:0;border-right:1px solid var(--line);z-index:20;padding:26px 0 24px}
+  nav.chips::before{content:attr(aria-label);display:block;font:700 11.5px/1 var(--body);letter-spacing:.09em;text-transform:uppercase;color:var(--accent);padding:0 22px 14px max(22px,env(safe-area-inset-left))}
+  nav.chips .wrap{display:flex;flex-direction:column;align-items:stretch;overflow:visible;gap:2px;padding:0 12px 0 max(12px,env(safe-area-inset-left))}
+  nav.chips a{min-height:40px;padding:8px 12px;border:0;border-radius:10px;background:transparent;font-size:14px;line-height:1.3;white-space:normal;box-shadow:none}
+  nav.chips a:hover{background:var(--tint);color:var(--ink)}
+  nav.chips a[aria-current="true"]{background:var(--tint);color:var(--accent);font-weight:600;box-shadow:inset 3px 0 0 var(--accent)}
+  nav.chips a.qb{border:1.5px solid var(--accent);background:var(--tint);color:var(--accent);font-weight:700;margin-bottom:8px}
+  nav.chips a.qb:hover{background:var(--accent);color:var(--paper)}
+  html{scroll-padding-top:24px}
+  :root{--hit:40px}
+  .wrap{padding-left:var(--gut);padding-right:var(--gut)}
+  .totop{display:none!important}
+}
+@media (min-width:1680px){ .wrap{max-width:60rem} }
+
+/* motion and print */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{
+  :root:root:root{--paper:#fff;--card:#fff;--ink:#111;--quiet:#444;--line:#bbb;--tint:#eef2f6;--accent:#0b5d75;--base:#2457c5;--lg:#b3342b;--hyd:#1c8049;--pi:#9a5a08;--flow:#a3216f;color-scheme:light}
+  html{font-size:11.5pt}
+  body{padding:0;background:#fff}
+  nav.chips,.tools,.totop,.mech .mctl,.m3d .mbar{display:none!important}
+  .wrap{max-width:none;padding:0}
+  details.q,figure,table,.note,.partbar{break-inside:avoid}
+  figure.fig{overflow:visible}
+  figure.fig svg{min-width:0!important}
+  a{color:inherit}
+  @page{margin:14mm}
+}
+
+/* notes page only */
+.partbar,section{scroll-margin-top:0}
+.sumrow .tag{font-size:12px}
+.mech .mimg img{max-height:min(340px,60vh)}
+@media (max-width:600px){.mech .mimg{justify-content:flex-start}.mech .mimg img{max-height:none;min-width:540px;margin:0 auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<marker id="ahf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" class="mfill-flow"/></marker>
+<marker id="ahk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mfill-ink"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mfill-hyd"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mfill-pi"/></marker>
+</defs></svg>
+
+
 <header class="top"><div class="wrap">
 <p class="kicker">Organic chemistry · Substitution, elimination, aromatics, name reactions and alkenes</p>
 <h1>Substitution, elimination and alkene reactions, explained</h1>
@@ -4845,4 +4954,90 @@ This pair shows why oxymercuration is used when the alkene is next to a branched
     } else noDl('The download button needs this page to be opened inside Claude. Ask Claude in the chat for the zip.');
   }catch(e){ noDl('Could not start the download here. Ask Claude in the chat for the zip.'); }
 })();
-</script></body></html>
+</script><script id="resp-js">
+/* responsive helpers: readable figure text, scroll hint, current-topic highlight, back-to-top, print */
+(function(){
+ var MINPX=9, raf=window.requestAnimationFrame||function(f){return setTimeout(f,16)};
+ function each(sel,fn){Array.prototype.forEach.call(document.querySelectorAll(sel),fn)}
+ /* 1. a figure whose text would shrink below MINPX on a narrow screen keeps a minimum width and scrolls */
+ each('figure svg[viewBox]',function(s){
+  var vb=s.viewBox&&s.viewBox.baseVal; if(!vb||!vb.width) return;
+  var f=1e9; each2(s,'text',function(t){ if(!t.textContent.trim()) return; var fs=parseFloat(getComputedStyle(t).fontSize); if(fs>0&&fs<f) f=fs; });
+  if(f===1e9) return;
+  var need=Math.min(Math.ceil(vb.width*MINPX/f),Math.ceil(vb.width));
+  if(need>40) s.style.minWidth=need+'px';
+ });
+ function each2(root,sel,fn){Array.prototype.forEach.call(root.querySelectorAll(sel),fn)}
+ /* 2. hint on figures that really do overflow */
+ var pt=0;
+ function pan(){ each('figure.fig',function(f){ var over=f.scrollWidth>f.clientWidth+8; if(over!==f.classList.contains('pan')) f.classList.toggle('pan',over); }); }
+ function sched(){ if(pt) return; pt=1; raf(function(){pt=0;pan()}); }
+ pan(); window.addEventListener('resize',sched); window.addEventListener('orientationchange',sched);
+ document.addEventListener('toggle',sched,true);
+ if(document.fonts&&document.fonts.ready) document.fonts.ready.then(sched);
+ /* 3. current topic in the nav */
+ var nav=document.querySelector('nav.chips'), links=[], bar=null;
+ if(nav){
+  bar=nav.querySelector('.wrap');
+  each2(nav,'a[href^="#"]',function(a){var el=document.getElementById(a.getAttribute('href').slice(1)); if(el) links.push({a:a,el:el})});
+ }
+ var cur=null, st=0;
+ function spy(){
+  st=0; if(!links.length) return;
+  var line=Math.max(96,window.innerHeight*.22), hit=null;
+  for(var i=0;i<links.length;i++){ if(links[i].el.getBoundingClientRect().top<=line) hit=links[i]; }
+  if(hit===cur) return;
+  if(cur) cur.a.removeAttribute('aria-current');
+  cur=hit;
+  if(cur){ cur.a.setAttribute('aria-current','true');
+   if(bar&&bar.scrollWidth>bar.clientWidth+2&&getComputedStyle(bar).flexDirection==='row'){
+    var a=cur.a, x=a.offsetLeft-(bar.clientWidth-a.offsetWidth)/2; bar.scrollLeft=Math.max(0,x);
+   }
+  }
+ }
+ /* 4. back to top, phones and tablets only (the side index covers wide screens) */
+ var top=document.createElement('button'); top.type='button'; top.className='totop'; top.setAttribute('aria-label','Back to top'); top.textContent='↑';
+ top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})}); document.body.appendChild(top);
+ function onScroll(){ if(!st){st=1;raf(spy)} top.classList.toggle('on',window.scrollY>window.innerHeight*1.5); }
+ window.addEventListener('scroll',onScroll,{passive:true}); window.addEventListener('resize',onScroll); onScroll();
+
+ /* 6. step-through mechanism pictures on narrow screens: they are wider than the screen, so centre the part that has chemistry in it */
+ function box(img){
+  if(img._cb!==undefined) return img._cb;
+  img._cb=null;
+  try{
+   var w=160,h=Math.max(1,Math.round(w*img.naturalHeight/img.naturalWidth)),c=document.createElement('canvas'); c.width=w; c.height=h;
+   var x=c.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,w,h); x.drawImage(img,0,0,w,h);
+   var d=x.getImageData(0,0,w,h).data,l=w,r=-1;
+   for(var j=0;j<h;j++)for(var i=0;i<w;i++){var k=(j*w+i)*4; if(d[k]<235||d[k+1]<235||d[k+2]<235){ if(i<l)l=i; if(i>r)r=i; }}
+   if(r>=l) img._cb={l:l/w,r:(r+1)/w};
+  }catch(e){}
+  return img._cb;
+ }
+ function centre(m){
+  var f=m.querySelector('.mf.on')||m.closest('.mf')||m, img=f.querySelector('img');
+  if(!img||!img.naturalWidth||m.scrollWidth<=m.clientWidth+2) return;
+  var cb=box(img); if(!cb) return;
+  var mid=(cb.l+cb.r)/2*img.getBoundingClientRect().width+img.offsetLeft;
+  m.scrollLeft=Math.max(0,Math.min(m.scrollWidth-m.clientWidth,mid-m.clientWidth/2));
+ }
+ each('figure.mech',function(fig){
+  function go(){ each2(fig,'.mimg',function(m){ var on=m.closest('.mf'); if(!on||on.classList.contains('on')||!fig.classList.contains('js')) centre(m); }); }
+  each2(fig,'img',function(i){ if(i.complete) go(); else i.addEventListener('load',go); });
+  new MutationObserver(function(){ raf(go) }).observe(fig,{subtree:true,attributes:true,attributeFilter:['class']});
+  window.addEventListener('resize',function(){ raf(go) });
+ });
+
+ /* 7. wake a 3D model on tap (touch screens only; see the CSS) */
+ if(window.matchMedia&&window.matchMedia('(pointer:coarse)').matches){
+  var live=null;
+  document.addEventListener('touchstart',function(e){ var v=e.target&&e.target.closest?e.target.closest('.m3d .mview'):null; if(live&&live!==v){live.classList.remove('live');live=null;} },{passive:true,capture:true});
+  each('.m3d .mview',function(v){ v.addEventListener('click',function(){ if(live&&live!==v) live.classList.remove('live'); v.classList.add('live'); live=v; }); });
+ }
+ /* 5. print: open every answer, then put the cards back */
+ var was=[];
+ window.addEventListener('beforeprint',function(){ was=[]; each('details.q',function(d){was.push([d,d.open]); d.open=true}); });
+ window.addEventListener('afterprint',function(){ was.forEach(function(p){p[0].open=p[1]}); was=[]; });
+})();
+</script>
+</body></html>
